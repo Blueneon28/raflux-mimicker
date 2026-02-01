@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "tagline": "// NFT TICKETS",
+        "title": "NFT Tickets You Control",
+        "description": "Every ticket is minted as an NFT on-chain. You can buy just one or as many as you want"
+    },
+    {
+        "id": 2,
+        "tagline": "// GET HIGHER ODDS",
+        "title": "More Tickets, Higher Odds",
+        "description": "Each ticket is an entry. The more you hold, the better your chance to win."
+    },
+    {
+        "id": 3,
+        "tagline": "// EVM COMPATIBLE (BASE)",
+        "title": "Fairness Guaranteed by Chainlink VRF",
+        "description": "Even if you buy many tickets, the winner is always chosen randomly and provably fair using Chainlink VRF"
+    }
+]
